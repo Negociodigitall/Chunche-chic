@@ -1,7 +1,7 @@
 {
  "v": 1,
- "rev": 6,
- "seq": 5,
+ "rev": 7,
+ "seq": 6,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
   "lines": [
@@ -105,6 +105,22 @@
    "checks": [],
    "photos": [
     "fotos/cc-0005-j7ga64.jpg"
+   ],
+   "added": "2026-11-28"
+  },
+  {
+   "id": "cc-0006",
+   "name": "Estacion de Carga",
+   "brand": "",
+   "cond": "nuevo",
+   "price": 12000,
+   "was": 0,
+   "stock": 1,
+   "size": "",
+   "desc": "",
+   "checks": [],
+   "photos": [
+    "fotos/cc-0006-agnpoh.jpg"
    ],
    "added": "2026-11-28"
   }
