@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 10,
+ "rev": 11,
  "seq": 7,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
@@ -95,13 +95,13 @@
   {
    "id": "cc-0005",
    "name": "lampara",
-   "brand": "Lámpara de mesa estilo vintage industrial, con estructura me",
+   "brand": "",
    "cond": "nuevo-etiqueta",
    "price": 25000,
    "was": 0,
    "stock": 1,
    "size": "",
-   "desc": "",
+   "desc": "Lámpara de mesa estilo vintage industrial, con estructura metálica negra envejecida, bombilla LED de filamento cálido, pantalla protectora tipo jaula y cable con interruptor integrado. Ideal para decorar e iluminar cualquier espacio con un toque retro.",
    "checks": [],
    "photos": [
     "fotos/cc-0005-j7ga64.jpg"
