@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 16,
+ "rev": 17,
  "seq": 7,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
@@ -27,7 +27,7 @@
    "cond": "como-nuevo",
    "price": 18000,
    "was": 20000,
-   "stock": 1,
+   "stock": 0,
    "size": "",
    "desc": "tiene hasta 6 puertos,4 tipo usb y 2 tipo c perfecto para cargar sus dispositivos electronicos",
    "checks": [
