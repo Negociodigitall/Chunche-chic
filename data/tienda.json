@@ -1,7 +1,7 @@
 {
  "v": 1,
- "rev": 5,
- "seq": 4,
+ "rev": 6,
+ "seq": 5,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
   "lines": [
@@ -89,6 +89,22 @@
    ],
    "photos": [
     "fotos/cc-0004-tzpb5h.jpg"
+   ],
+   "added": "2026-11-28"
+  },
+  {
+   "id": "cc-0005",
+   "name": "lampara",
+   "brand": "",
+   "cond": "nuevo-etiqueta",
+   "price": 25000,
+   "was": 0,
+   "stock": 1,
+   "size": "",
+   "desc": "",
+   "checks": [],
+   "photos": [
+    "fotos/cc-0005-j7ga64.jpg"
    ],
    "added": "2026-11-28"
   }
