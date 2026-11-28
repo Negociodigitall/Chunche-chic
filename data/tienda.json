@@ -1,7 +1,7 @@
 {
  "v": 1,
- "rev": 3,
- "seq": 2,
+ "rev": 4,
+ "seq": 3,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
   "lines": [
@@ -53,6 +53,24 @@
    ],
    "photos": [
     "fotos/cc-0002-c5fec0.jpg"
+   ],
+   "added": "2026-11-28"
+  },
+  {
+   "id": "cc-0003",
+   "name": "Cargador de laptop",
+   "brand": "",
+   "cond": "nuevo-etiqueta",
+   "price": 20000,
+   "was": 0,
+   "stock": 1,
+   "size": "",
+   "desc": "",
+   "checks": [
+    "Funciona a la perfeccion"
+   ],
+   "photos": [
+    "fotos/cc-0003-ylb2fp.jpg"
    ],
    "added": "2026-11-28"
   }
