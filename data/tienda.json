@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 12,
+ "rev": 13,
  "seq": 7,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
@@ -117,7 +117,7 @@
    "was": 0,
    "stock": 1,
    "size": "",
-   "desc": "",
+   "desc": "Estación de carga múltiple de color blanco, equipada con cinco puertos USB-A y un puerto USB-C. Permite cargar varios dispositivos simultáneamente en un diseño compacto y práctico.",
    "checks": [],
    "photos": [
     "fotos/cc-0006-agnpoh.jpg"
