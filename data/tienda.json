@@ -1,7 +1,7 @@
 {
  "v": 1,
- "rev": 4,
- "seq": 3,
+ "rev": 5,
+ "seq": 4,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
   "lines": [
@@ -71,6 +71,24 @@
    ],
    "photos": [
     "fotos/cc-0003-ylb2fp.jpg"
+   ],
+   "added": "2026-11-28"
+  },
+  {
+   "id": "cc-0004",
+   "name": "Cargador portatil solar",
+   "brand": "Mregb",
+   "cond": "nuevo-etiqueta",
+   "price": 12000,
+   "was": 15000,
+   "stock": 1,
+   "size": "",
+   "desc": "incluye linterna,brujula, perfecto para cargar su celular ,y se carga con paneles solares o mediante cargador tipo c",
+   "checks": [
+    "Funciona a la perfeccion"
+   ],
+   "photos": [
+    "fotos/cc-0004-tzpb5h.jpg"
    ],
    "added": "2026-11-28"
   }
