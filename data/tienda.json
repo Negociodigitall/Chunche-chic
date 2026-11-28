@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 8,
+ "rev": 9,
  "seq": 7,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
@@ -95,7 +95,7 @@
   {
    "id": "cc-0005",
    "name": "lampara",
-   "brand": "",
+   "brand": "Lámpara de mesa estilo vintage industrial, con estructura me",
    "cond": "nuevo-etiqueta",
    "price": 25000,
    "was": 0,
