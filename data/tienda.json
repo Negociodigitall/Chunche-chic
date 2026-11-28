@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 2,
+ "rev": 3,
  "seq": 2,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
@@ -40,7 +40,7 @@
   },
   {
    "id": "cc-0002",
-   "name": "regleta de viaje",
+   "name": "Regleta de viaje",
    "brand": "kakahigh",
    "cond": "nuevo-etiqueta",
    "price": 15000,
