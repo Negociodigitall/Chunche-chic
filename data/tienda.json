@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 21,
+ "rev": 22,
  "seq": 7,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
@@ -47,7 +47,7 @@
    "was": 0,
    "stock": 1,
    "size": "",
-   "desc": "regleta que incluye puertos usb y tipo c perfecto para viajes",
+   "desc": "Regleta blanca con tres tomas de corriente universales, dos puertos USB-A y un puerto USB-C. Incluye cable de alimentación y adaptadores para diferentes tipos de enchufe.",
    "checks": [
     "funciona a la perfeccion"
    ],
