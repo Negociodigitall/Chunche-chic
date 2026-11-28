@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 19,
+ "rev": 20,
  "seq": 7,
  "settings": {
   "bar": "Pago contra entrega o por SINPE Móvil · Envíos a todo el país",
@@ -65,7 +65,7 @@
    "was": 0,
    "stock": 1,
    "size": "",
-   "desc": "",
+   "desc": "Adaptador de corriente de 45 W con cable de alimentación y conector de salida DC. Diseñado para suministrar energía a dispositivos electrónicos compatibles.",
    "checks": [
     "Funciona a la perfeccion"
    ],
